@@ -1,0 +1,11 @@
+.env
+.env.example
+runs/
+out/
+harness/
+data/
+__pycache__/
+*.pyc
+.git/
+README.md
+Makefile
